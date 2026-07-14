@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+static/uploads/
+
+sign_mnist_train.csv
+sign_mnist_test.csv
